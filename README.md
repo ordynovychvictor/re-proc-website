@@ -34,3 +34,7 @@ Then open http://localhost:8000.
 1. In the repository's Settings → Pages, set Source to "GitHub Actions".
 2. At your DNS provider, point `re-proc.com` at GitHub Pages: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `www` CNAME to `<github-user>.github.io`.
 3. Once DNS resolves, tick "Enforce HTTPS" in Settings → Pages.
+
+## Brand merchandise
+
+T-shirt, hoodie, cap, mug, notebook and pen designs with print-ready artwork are in [`brand/merch/`](brand/merch/README.md).
