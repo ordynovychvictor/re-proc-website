@@ -11,6 +11,9 @@ Team members are placeholders ("Name Surname" with a silhouette). To add a photo
 - `index.html`: home page (services, platforms, approach, engagement models, team teaser, short contact section)
 - `contact.html`: contact page (office address, phone, email, contact form, Google Maps)
 - `team.html`: team page (CEO & Chief Architect, project managers, consultants)
+- `services.html`: detailed services page
+- `news.html`: News & Blog index with News / Blog filter
+- `news-*.html`, `blog-*.html`: individual articles. To add one, copy an article page, change its text, and add a card for it to `news.html`
 - `assets/styles.css`: styles
 - `assets/main.js`: mobile menu and contact form (opens a pre-filled email to info@re-proc.com)
 - `assets/favicon.svg`: icon mark
