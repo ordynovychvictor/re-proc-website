@@ -1,0 +1,22 @@
+<svg width="600" height="340" viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;800&amp;family=JetBrains+Mono:wght@300&amp;display=swap');
+      .wm { font-family:'Outfit',sans-serif; font-weight:800; font-size:96px; fill:#ffffff; letter-spacing:-3px; }
+      .co { font-family:'Outfit',sans-serif; font-weight:800; font-size:96px; fill:#22d3ee; letter-spacing:-3px; }
+      .tg { font-family:'JetBrains Mono',monospace; font-weight:300; font-size:13px; fill:#22d3ee; letter-spacing:5px; }
+      .sb { font-family:'Outfit',sans-serif; font-weight:300; font-size:12px; fill:#4a6a8a; letter-spacing:5px; }
+    </style>
+  </defs>
+  <rect width="600" height="340" rx="14" fill="#0d1520"/>
+  <path fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="square" d="M44,40 L44,60 M44,40 L64,40"/>
+  <path fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="square" d="M556,40 L556,60 M556,40 L536,40"/>
+  <path fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="square" d="M44,300 L44,280 M44,300 L64,300"/>
+  <path fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="square" d="M556,300 L556,280 M556,300 L536,300"/>
+  <line x1="80" y1="68" x2="520" y2="68" stroke="#1e3a52" stroke-width="0.5"/>
+  <text text-anchor="middle" x="300" y="196"><tspan class="wm">re</tspan><tspan class="co">:</tspan><tspan class="wm">proc</tspan></text>
+  <line x1="80" y1="224" x2="520" y2="224" stroke="#1e3a52" stroke-width="0.5"/>
+  <text class="tg" x="300" y="256" text-anchor="middle">&gt; PROCESS REENGINEERING</text>
+  <line x1="80" y1="268" x2="520" y2="268" stroke="#1e3a52" stroke-width="0.5"/>
+  <text class="sb" x="300" y="288" text-anchor="middle">IT CONSULTANCY  ·  CCM  ·  ARCHITECTURE</text>
+</svg>
