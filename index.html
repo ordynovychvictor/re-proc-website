@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>re:proc — Process Reengineering. OpenText &amp; Quadient CCM / ECM Professional Services</title>
-  <meta name="description" content="re:proc is a consulting firm delivering end-to-end OpenText and Quadient CCM and ECM projects: project management, business analysis, development and support for OpenText Exstream, Communications and Quadient Inspire Evolve and Flex.">
-  <meta property="og:title" content="re:proc — CCM &amp; ECM Professional Services">
-  <meta property="og:description" content="End-to-end OpenText and Quadient CCM / ECM delivery: PMs, business analysts and developers.">
+  <meta name="description" content="re:proc is a consulting firm delivering end-to-end OpenText and Quadient CCM and ECM projects: project management, business analysis, development and support.">
+  <meta property="og:title" content="re:proc — Process Reengineering. OpenText &amp; Quadient CCM / ECM Professional Services">
+  <meta property="og:description" content="re:proc is a consulting firm delivering end-to-end OpenText and Quadient CCM and ECM projects: project management, business analysis, development and support.">
   <meta property="og:image" content="https://re-proc.com/assets/logo-dark.svg">
   <meta property="og:url" content="https://re-proc.com/">
   <meta property="og:type" content="website">
@@ -18,25 +18,26 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="brand" aria-label="re:proc home">
+      <a href="index.html" class="brand" aria-label="re:proc home">
         <span class="wordmark">re<b>:</b>proc</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
-      <nav id="nav-menu" class="nav-menu">
-        <a href="#services">Services</a>
-        <a href="#platforms">Platforms</a>
-        <a href="#approach">Approach</a>
-        <a href="#team">Team</a>
-        <a href="#contact" class="btn btn-small">Contact us</a>
+      <nav id="nav-menu" class="nav-menu" aria-label="Main">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#platforms">Platforms</a>
+        <a href="index.html#approach">Approach</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html" class="btn btn-small">Contact us</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main">
     <section class="hero">
       <div class="container hero-inner">
         <p class="hero-tag">&gt; PROCESS REENGINEERING</p>
@@ -44,7 +45,7 @@
         <h1>Customer communications and content, <span class="accent">delivered end&nbsp;to&nbsp;end.</span></h1>
         <p class="lead">re:proc is a consulting firm specializing in Customer Communications Management (CCM) and Enterprise Content Management (ECM). Our teams take OpenText and Quadient projects from first requirements to production and beyond.</p>
         <div class="hero-actions">
-          <a href="#contact" class="btn">Start a project</a>
+          <a href="contact.html" class="btn">Start a project</a>
           <a href="#services" class="btn btn-ghost">Our services</a>
         </div>
         <ul class="hero-stats">
@@ -175,7 +176,7 @@
       </div>
     </section>
 
-    <section id="team" class="section section-alt">
+    <section id="engagement" class="section section-alt">
       <div class="container two-col">
         <div>
           <p class="eyebrow">Engagement models</p>
@@ -191,72 +192,81 @@
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <div class="container contact-inner">
+    <section id="team" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Our people</p>
+            <h2>Senior specialists on every engagement</h2>
+            <p class="section-lead">A small, senior team led by a hands-on architect. The people who design your solution are the people who deliver it.</p>
+          </div>
+          <a href="team.html" class="btn btn-outline">Meet the team</a>
+        </div>
+        <div class="grid roles">
+          <a class="role" href="team.html#leadership"><span class="role-k">Leadership</span><strong>CEO &amp; Chief Architect</strong><span>Company direction and solution architecture for every project.</span></a>
+          <a class="role" href="team.html#project-managers"><span class="role-k">Delivery</span><strong>Project managers</strong><span>Plans, governance and stakeholder management from kickoff to go-live.</span></a>
+          <a class="role" href="team.html#consultants"><span class="role-k">Expertise</span><strong>Consultants</strong><span>OpenText and Quadient CCM and ECM analysts and developers.</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-band">
+      <div class="container contact-band-inner">
         <div>
           <p class="eyebrow">Contact</p>
           <h2>Let's talk about your project</h2>
           <p class="section-lead">Tell us about your platform, timeline and team. We'll get back to you within one business day.</p>
-          <p class="contact-line"><a href="mailto:info@re-proc.com">info@re-proc.com</a></p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn">Contact us</a>
+            <a href="tel:+380662261010" class="btn btn-ghost">Call +38 (066) 226-10-10</a>
+          </div>
         </div>
-        <form class="contact-form" id="contact-form">
-          <label>Name<input name="name" required autocomplete="name"></label>
-          <label>Company<input name="company" autocomplete="organization"></label>
-          <label>Email<input name="email" type="email" required autocomplete="email"></label>
-          <label>Deployment
-            <select name="deployment">
-              <option>Cloud / SaaS</option>
-              <option>On premise / private cloud</option>
-              <option>Hybrid</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
-          <label class="full">Platform
-            <select name="platform">
-              <optgroup label="OpenText CCM">
-                <option>OpenText Communications (Exstream Cloud Edition)</option>
-                <option>OpenText Exstream (on premise)</option>
-                <option>Communications Designer / Empower</option>
-                <option>OpenText Communications for Guidewire</option>
-                <option>Classic Exstream</option>
-                <option>StreamServe</option>
-                <option>xPression</option>
-              </optgroup>
-              <optgroup label="OpenText ECM">
-                <option>Content Management (Extended ECM)</option>
-                <option>Core Content Management</option>
-                <option>Documentum</option>
-                <option>Archive Center / Archiving for SAP</option>
-                <option>Core Archive for SAP</option>
-                <option>InfoArchive</option>
-              </optgroup>
-              <optgroup label="Quadient CCM">
-                <option>Inspire Evolve</option>
-                <option>Inspire Flex (Designer, Scaler, Interactive)</option>
-                <option>Inspire Flex on Quadient Cloud</option>
-                <option>Inspire Journey</option>
-                <option>Archive &amp; Retrieval</option>
-              </optgroup>
-              <optgroup label="Other">
-                <option>Migration between platforms</option>
-                <option>Other / not sure yet</option>
-              </optgroup>
-            </select>
-          </label>
-          <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
-          <button type="submit" class="btn full">Send message</button>
-        </form>
+        <ul class="contact-mini">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><div><span>Phone</span><a href="tel:+380662261010">+38 (066) 226-10-10</a></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><span>Email</span><a href="mailto:info@re-proc.com">info@re-proc.com</a></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><span>Office</span>Shevchenka St. 25, Lviv 79033, Ukraine</div></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <span class="wordmark">re<b>:</b>proc</span>
-        <p>&copy; <span id="year">2026</span> re:proc. All rights reserved.</p>
+        <p class="footer-tag">&gt; PROCESS REENGINEERING</p>
+        <p>OpenText and Quadient CCM &amp; ECM professional services. Built right, end to end.</p>
       </div>
-      <p class="fine">OpenText, Exstream, Quadient, Inspire Evolve and Inspire Flex are trademarks of their respective owners. re:proc is an independent consulting firm.</p>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#approach">Approach</a></li>
+          <li><a href="index.html#engagement">Engagement models</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Platforms</h3>
+        <ul>
+          <li><a href="index.html#platforms">OpenText CCM</a></li>
+          <li><a href="index.html#platforms">OpenText ECM</a></li>
+          <li><a href="index.html#platforms">Quadient CCM</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <address>
+          Shevchenka St. 25<br>Lviv 79033, Ukraine<br>
+          <a href="tel:+380662261010">+38 (066) 226-10-10</a><br>
+          <a href="mailto:info@re-proc.com">info@re-proc.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> re:proc. All rights reserved.</p>
+      <p class="fine">OpenText, Exstream, Documentum, Quadient and Inspire are trademarks of their respective owners. re:proc is an independent consulting firm.</p>
     </div>
   </footer>
 

@@ -2,11 +2,15 @@
 
 Website for re:proc (process reengineering), a consulting firm delivering OpenText and Quadient CCM / ECM professional services.
 
-Plain static site (HTML, CSS, a little JavaScript), no build step.
+Plain static site (HTML, CSS, a little JavaScript), no build step. Header and footer are repeated in each page: change all three when editing them.
+
+Team members are placeholders ("Name Surname" with a silhouette). To add a photo, replace the `<svg>` inside `.leader-photo` or `.avatar` with `<img src="assets/team/name.jpg" alt="Full name">`.
 
 ## Structure
 
-- `index.html`: the whole one-page site
+- `index.html`: home page (services, platforms, approach, engagement models, team teaser, short contact section)
+- `contact.html`: contact page (office address, phone, email, contact form, Google Maps)
+- `team.html`: team page (CEO & Chief Architect, project managers, consultants)
 - `assets/styles.css`: styles
 - `assets/main.js`: mobile menu and contact form (opens a pre-filled email to info@re-proc.com)
 - `assets/favicon.svg`: icon mark

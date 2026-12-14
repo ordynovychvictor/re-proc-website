@@ -17,7 +17,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // Contact form: opens the visitor's mail client (static site, no backend).
 // To use a form service instead (e.g. Formspree), set the form's action/method and remove this handler.
-document.getElementById('contact-form').addEventListener('submit', (e) => {
+const form = document.getElementById('contact-form');
+if (form) form.addEventListener('submit', (e) => {
   e.preventDefault();
   const f = new FormData(e.target);
   const subject = `Project inquiry: ${f.get('platform')} — ${f.get('company') || f.get('name')}`;
