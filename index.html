@@ -203,14 +203,44 @@
           <label>Name<input name="name" required autocomplete="name"></label>
           <label>Company<input name="company" autocomplete="organization"></label>
           <label>Email<input name="email" type="email" required autocomplete="email"></label>
-          <label>Platform
-            <select name="platform">
-              <option>OpenText Exstream</option>
-              <option>OpenText Communications</option>
-              <option>OpenText ECM</option>
-              <option>Quadient Inspire Evolve</option>
-              <option>Quadient Inspire Flex</option>
+          <label>Deployment
+            <select name="deployment">
+              <option>Cloud / SaaS</option>
+              <option>On premise / private cloud</option>
+              <option>Hybrid</option>
               <option>Not sure yet</option>
+            </select>
+          </label>
+          <label class="full">Platform
+            <select name="platform">
+              <optgroup label="OpenText CCM">
+                <option>OpenText Communications (Exstream Cloud Edition)</option>
+                <option>OpenText Exstream (on premise)</option>
+                <option>Communications Designer / Empower</option>
+                <option>OpenText Communications for Guidewire</option>
+                <option>Classic Exstream</option>
+                <option>StreamServe</option>
+                <option>xPression</option>
+              </optgroup>
+              <optgroup label="OpenText ECM">
+                <option>Content Management (Extended ECM)</option>
+                <option>Core Content Management</option>
+                <option>Documentum</option>
+                <option>Archive Center / Archiving for SAP</option>
+                <option>Core Archive for SAP</option>
+                <option>InfoArchive</option>
+              </optgroup>
+              <optgroup label="Quadient CCM">
+                <option>Inspire Evolve</option>
+                <option>Inspire Flex (Designer, Scaler, Interactive)</option>
+                <option>Inspire Flex on Quadient Cloud</option>
+                <option>Inspire Journey</option>
+                <option>Archive &amp; Retrieval</option>
+              </optgroup>
+              <optgroup label="Other">
+                <option>Migration between platforms</option>
+                <option>Other / not sure yet</option>
+              </optgroup>
             </select>
           </label>
           <label class="full">Message<textarea name="message" rows="4" required></textarea></label>

@@ -185,3 +185,4 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+.contact-form optgroup { color: var(--ink); font-weight: 700; }

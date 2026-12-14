@@ -26,6 +26,7 @@ document.getElementById('contact-form').addEventListener('submit', (e) => {
     `Company: ${f.get('company')}`,
     `Email: ${f.get('email')}`,
     `Platform: ${f.get('platform')}`,
+    `Deployment: ${f.get('deployment')}`,
     '',
     f.get('message'),
   ].join('\n');
